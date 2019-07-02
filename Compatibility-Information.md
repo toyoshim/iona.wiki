@@ -1,4 +1,5 @@
 System Boards and Game Titles that are confirmed as compatible with iona.
+If you know other titles that works with iona, please share your information at https://github.com/toyoshim/iona/issues.
 
 | system Board   | Title                           | Status |
 -----------------|---------------------------------|---------
