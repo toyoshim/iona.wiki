@@ -1,5 +1,4 @@
 System Boards and Game Titles that are confirmed as compatible with iona.
-Probably, it works for almost all of naomi titles.
 
 | system Board   | Title                           | Status |
 -----------------|---------------------------------|---------
