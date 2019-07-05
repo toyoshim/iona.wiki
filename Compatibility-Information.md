@@ -30,4 +30,5 @@ If you know other titles that works with iona, please share your information at 
 | naomi          | Puyo Puyo Fever                  | Work   |
 | system12       | Paca Paca Passion (PPP1)         | Work   |
 | system12       | Paca Paca Passion Special (PSP1) | Work   |
+| system 246/256 | Soul Calibur III                 | Work   |
 | system 246/256 | Fate/Unlimited Codes             | Work   |
