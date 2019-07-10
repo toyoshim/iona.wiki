@@ -1,34 +1,37 @@
 System Boards and Game Titles that are confirmed as compatible with iona.
 If you know other titles that works with iona, please share your information at https://github.com/toyoshim/iona/issues.
 
-| system Board   | Title                            | Status |
------------------|----------------------------------|---------
-| naomi          | Ikaruga                          | Work   |
-| naomi          | The Castle of Shikigami II       | Work   |
-| naomi          | Trigger Heart Exelica            | Work   |
-| naomi          | Mamorukun Curse!                 | Work   |
-| naomi          | Karous                           | Work   |
-| naomi          | Exzeal                           | Work   |
-| naomi          | Radirgy                          | Work   |
-| naomi          | Radirgy Noa                      | Work   |
-| naomi          | Border Down                      | Work   |
-| naomi          | Senko no Ronde                   | Work   |
-| naomi          | Gigawing 2                       | Work   |
-| naomi          | Zero Gunner 2                    | Work   |
-| naomi          | Chaos Field                      | Work   |
-| naomi          | Gunspike                         | Work   |
+| system Board   | Title                            | Status | SW Table      |
+|----------------|----------------------------------|--------|---------------|
+| naomi          | Ikaruga                          | Work   |[[SW Standard]]|
+| naomi          | The Castle of Shikigami II       | Work   |[[SW Standard]]|
+| naomi          | Trigger Heart Exelica            | Work   |[[SW Standard]]|
+| naomi          | Mamorukun Curse!                 | Work   |[[SW Standard]]|
+| naomi          | Karous                           | Work   |[[SW Standard]]|
+| naomi          | Exzeal                           | Work   |[[SW Standard]]|
+| naomi          | Radirgy                          | Work   |[[SW Standard]]|
+| naomi          | Radirgy Noa                      | Work   |[[SW Standard]]|
+| naomi          | Border Down                      | Work   |[[SW Standard]]|
+| naomi          | Senko no Ronde                   | Work   |[[SW Standard]]|
+| naomi          | Gigawing 2                       | Work   |[[SW Standard]]|
+| naomi          | Zero Gunner 2                    | Work   |[[SW Standard]]|
+| naomi          | Chaos Field                      | Work   |[[SW Standard]]|
+| naomi          | Gunspike                         | Work   |[[SW Standard]]|
 | naomi          | Virtual-On Oratorio Tangram      | Work   |
-| naomi          | Project Justice                  | Work   |
-| naomi          | GUILTY GEAR XX Accent Core       | Work   |
-| naomi          | Melty Blood Act Cadenza          | Work   |
-| naomi          | Capcom Vs. SNK 2                 | Work   |
-| naomi          | Power Stone                      | Work   |
-| naomi          | Power Stone 2                    | Work   |
-| naomi          | Cleopatra Fortune+               | Work   |
-| naomi          | Doki Doki Idol Star Seeker       | Work   |
-| naomi          | Azumanga Daioh Puzzle Bobble     | Work   |
-| naomi          | Puyo Puyo Fever                  | Work   |
+| naomi          | Project Justice                  | Work   |[[SW Standard]]|
+| naomi          | GUILTY GEAR XX Accent Core       | Work   |[[SW Standard]]|
+| naomi          | Melty Blood Act Cadenza          | Work   |[[SW Standard]]|
+| naomi          | Capcom Vs. SNK 2                 | Work   |[[SW Standard]]|
+| naomi          | Power Stone                      | Work   |[[SW Standard]]|
+| naomi          | Power Stone 2                    | Work   |[[SW Standard]]|
+| naomi          | Cleopatra Fortune+               | Work   |[[SW Standard]]|
+| naomi          | Doki Doki Idol Star Seeker       | Work   |[[SW Standard]]|
+| naomi          | Azumanga Daioh Puzzle Bobble     | Work   |[[SW Standard]]|
+| naomi          | Puyo Puyo Fever                  | Work   |[[SW Standard]]|
 | system12       | Paca Paca Passion (PPP1)         | Work   |
 | system12       | Paca Paca Passion Special (PSP1) | Work   |
-| system 246/256 | Soul Calibur III                 | Work   |
-| system 246/256 | Fate/Unlimited Codes             | Work   |
+| system 246/256 | Soul Calibur III                 | Work   |[[SW Standard]]|
+| system 246/256 | Fate/Unlimited Codes             | Work   |[[SW Standard]]|
+| system 246/256 | Zoids Infinity                   | Work   |[[SW Zoids]]   |
+| system 246/256 | Zoids Infinity EX                | Work   |[[SW Zoids]]   |
+| system 246/256 | Zoids Infinity EX Plus           | Work   |[[SW Zoids]]   |
