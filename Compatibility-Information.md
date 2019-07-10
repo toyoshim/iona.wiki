@@ -17,7 +17,7 @@ If you know other titles that works with iona, please share your information at 
 | naomi          | Zero Gunner 2                    | Work   |[[SW Standard]] |
 | naomi          | Chaos Field                      | Work   |[[SW Standard]] |
 | naomi          | Gunspike                         | Work   |[[SW Standard]] |
-| naomi          | Virtual-On Oratorio Tangram      | Work   |[[SW-VirtualOn]]|
+| naomi          | Virtual-On Oratorio Tangram      | Work   |[[SW VirtualOn]]|
 | naomi          | Project Justice                  | Work   |[[SW Standard]] |
 | naomi          | GUILTY GEAR XX Accent Core       | Work   |[[SW Standard]] |
 | naomi          | Melty Blood Act Cadenza          | Work   |[[SW Standard]] |
