@@ -29,8 +29,8 @@ If you know other titles that works with iona, please share your information at 
 | naomi          | Azumanga Daioh Puzzle Bobble     | Work   |[[SW Standard]] |
 | naomi          | Puyo Puyo Fever                  | Work   |[[SW Standard]] |
 | naomi          | Idol Janshi Suchie-Pai 3         | Work   |[[SW SuchiePai]]|
-| system12       | Paca Paca Passion (PPP1)         | Work   |
-| system12       | Paca Paca Passion Special (PSP1) | Work   |
+| system12       | Paca Paca Passion (PPP1)         | Work   |[[SW Standard]] |
+| system12       | Paca Paca Passion Special (PSP1) | Work   |[[SW Standard]] |
 | system 246/256 | Soul Calibur III                 | Work   |[[SW Standard]] |
 | system 246/256 | Fate/Unlimited Codes             | Work   |[[SW Standard]] |
 | system 246/256 | Zoids Infinity                   | Work   |[[SW Zoids]]    |
