@@ -36,3 +36,4 @@ If you know other titles that works with iona, please share your information at 
 | system 246/256 | Zoids Infinity                   | Work   |[[SW Zoids]]    |
 | system 246/256 | Zoids Infinity EX                | Work   |[[SW Zoids]]    |
 | system 246/256 | Zoids Infinity EX Plus           | Work   |[[SW Zoids]]    |
+| TAITO Type X2  | BLAZBLUE -CALAMITY TRIGGER-      | Work   |[[SW Standard]] |
