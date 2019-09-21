@@ -28,6 +28,7 @@ If you know other titles that works with iona, please share your information at 
 | naomi          | Doki Doki Idol Star Seeker       | Work   |[[SW Standard]] |
 | naomi          | Azumanga Daioh Puzzle Bobble     | Work   |[[SW Standard]] |
 | naomi          | Puyo Puyo Fever                  | Work   |[[SW Standard]] |
+| naomi          | Street Fighter Zero 3 Upper      | Work   |[[SW Standard]] |
 | naomi          | Idol Janshi Suchie-Pai 3         | Work   |[[SW SuchiePai]]|
 | naomi2         | Virtua Fighter 4                 | Work   |[[SW Standard]] |
 | Lindbergh      | Power Smash 3                    | Work   |[[SW Standard]] |
