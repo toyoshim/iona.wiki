@@ -49,5 +49,6 @@ If you know other titles that works with iona, please share your information at 
 | TAITO Type X2  | THE KING OF FIGHTERS XII         | Work    |[[SW Standard]] |
 | SYSTEM-573     | Salary Man Champ                 | Work    |[[SW Standard]] |
 | SYSTEM-573     | Konami 80's Arcade Gallery       | Work(*1)|[[SW Standard]] |
+| exA-Arcadia    | -                                | Work    | -              |
 
 *1: This title seems to have a bug to subtract coin credit by an index starting from 0 though the spec requires starting from 1. IONA-JS Ver 1.10b+ implements a workaround to support this title.
