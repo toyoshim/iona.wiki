@@ -12,8 +12,8 @@
 
 |output value\bit|bit7|bit6|bit5|bit4|bit3|bit2|bit1|bit0|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|  0x40 |  A  |  -  |  E  |  I  |  M  | KAN |  -  |  -  |
-|  0x20 |  B  |  -  |  F  |  J  |  N  |REACH|START|  -  |
+|  0x40 |  A  |  -  |  E  |  I  |  M  | KAN |START|  -  |
+|  0x20 |  B  |  -  |  F  |  J  |  N  |REACH|  -  |  -  |
 |  0x10 |  C  |  -  |  G  |  K  | CHI | RON |  -  |  -  |
 |  0x80 |  D  |  -  |  H  |  L  | PON |  -  |  -  |  -  |
 
