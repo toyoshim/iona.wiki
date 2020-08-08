@@ -31,6 +31,7 @@ If you know other titles that works with iona, please share your information at 
 | naomi          | Street Fighter Zero 3 Upper      | Work    |[[SW Standard]] |
 | naomi          | Idol Janshi Suchie-Pai 3         | Work    |[[SW SuchiePai]]|
 | naomi2         | Virtua Fighter 4                 | Work    |[[SW Standard]] |
+| naomi2         | Virtua Tennis (Power Smash)      | Work    |[[SW Standard]] |
 | Lindbergh      | Power Smash 3                    | Work    |[[SW Standard]] |
 | system12       | Paca Paca Passion (PPP1)         | Work    |[[SW Standard]] |
 | system12       | Paca Paca Passion Special (PSP1) | Work    |[[SW Standard]] |
@@ -52,5 +53,6 @@ If you know other titles that works with iona, please share your information at 
 | exA-Arcadia    | AKA & BLUE TYPE-R                | Work    |[[SW Standard]] |
 | exA-Arcadia    | INFENOS EXA                      | Work    |[[SW Standard]] |
 | exA-Arcadia    | CHAOS CODE -EXACT XENO ATTACK-   | Work    |[[SW Standard]] |
+| exA-Arcadia    | AKYRIOS EXA                      | Work    |[[SW Standard]] |
 
 *1: This title seems to have a bug to subtract coin credit by an index starting from 0 though the spec requires starting from 1. IONA-JS Ver 1.10b+ implements a workaround to support this title.
