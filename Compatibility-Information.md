@@ -32,8 +32,8 @@ If you know other titles that works with iona, please share your information at 
 | naomi          | Idol Janshi Suchie-Pai 3               | Work    |[[SW SuchiePai]]|
 | naomi          | Capcom vs SNK Millenium Fight 2000 Pro | Work    |[[SW Standard]] |
 | naomi          | Fists of the North Star (*2)           | Work    |[[SW Standard]] |
+| naomi          | Virtua Tennis (Power Smash)            | Work    |[[SW Standard]] |
 | naomi2         | Virtua Fighter 4                       | Work    |[[SW Standard]] |
-| naomi2         | Virtua Tennis (Power Smash)            | Work    |[[SW Standard]] |
 | Lindbergh      | Power Smash 3                          | Work    |[[SW Standard]] |
 | system12       | Paca Paca Passion (PPP1)               | Work    |[[SW Standard]] |
 | system12       | Paca Paca Passion Special (PSP1)       | Work    |[[SW Standard]] |
