@@ -38,6 +38,7 @@ If you know other titles that works with iona, please share your information at 
 | naomi          | Project Justice - Rival Schools 2       | Work    |[[SW Standard]] |
 | naomi2         | Virtua Fighter 4                        | Work    |[[SW Standard]] |
 | naomi2         | Beach Spikers                           | Work    |[[SW Standard]] |
+| hikaru         | Virtual-On Force                        | Work    |[[SW VirtualOn]]|
 | Lindbergh      | Power Smash 3                           | Work    |[[SW Standard]] |
 | system12       | Paca Paca Passion (PPP1)                | Work    |[[SW Standard]] |
 | system12       | Paca Paca Passion Special (PSP1)        | Work    |[[SW Standard]] |
