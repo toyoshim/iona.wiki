@@ -61,6 +61,7 @@ If you know other titles that works with iona, please share your information at 
 | exA-Arcadia    | INFENOS EXA                             | Work    |[[SW Standard]] |
 | exA-Arcadia    | CHAOS CODE -EXACT XENO ATTACK-          | Work    |[[SW Standard]] |
 | exA-Arcadia    | AKYRIOS EXA                             | Work    |[[SW Standard]] |
+| -              | Death Smiles II                         | Work    |[[SW Standard]] |
 
 *1: This title seems to have a bug to subtract coin credit by an index starting from 0 though the spec requires starting from 1. IONA-JS Ver 1.10b+ implements a workaround to support this title.
 *2: Unofficial conversion from Atomiswave.
